@@ -1,15 +1,15 @@
 class Kdt < Formula
   desc "Kubernetes diagnostics, events and logs in a terminal UI"
   homepage "https://github.com/agardenat/kdt"
-  version "2.15.0"
-  url "https://github.com/agardenat/kdt/releases/download/v2.15.0/kdt-macos-universal.tar.gz"
-  sha256 "07530ed277c8b352cdbfec8556d6f05607dc0fa35a58cbd89b0e76a1ac8da67c"
+  version "2.16.0"
+  url "https://github.com/agardenat/kdt/releases/download/v2.16.0/kdt-macos-universal.tar.gz"
+  sha256 "f26473b98f5c20c3419a711931aa269df66fc42cc1ed801f3e794a4b8dc1fdcf"
 
   depends_on :macos
 
   bottle do
-    root_url "https://github.com/agardenat/kdt/releases/download/v2.15.0"
-    sha256 cellar: :any_skip_relocation, all: "139e445ff007f3956dede413c6da4950d51a571e603ceae365b9a98a88643342"
+    root_url "https://github.com/agardenat/kdt/releases/download/v2.16.0"
+    sha256 cellar: :any_skip_relocation, all: "28dafefc1b524a7241f919f095c7e709ad8c06179f25df0bb8ca7be4c51fccba"
   end
 
   def install
